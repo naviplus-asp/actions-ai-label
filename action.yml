@@ -8,7 +8,7 @@ inputs:
   ai_tools:
     description: 'AIツール名のリスト（JSON配列文字列）'
     required: false
-    default: '["GitHub Copilot","Cursor","Devin","Claude Code","Codex","Kiro"]'
+    default: '["GitHub Copilot","Cursor","Devin","Claude Code","Codex","Kiro","AWS DevOps Agent"]'
   section_heading:
     description: 'PR本文でチェック欄を探す見出し（このセクションが無いPRではラベル操作をスキップする）'
     required: false
